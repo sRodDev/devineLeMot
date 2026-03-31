@@ -1,0 +1,6 @@
+# fichiers système
+.DS_Store
+Thumbs.db
+
+# dossiers potentiels
+node_modules
