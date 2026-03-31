@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.game {
+    background: white;
+    padding: 30px;
+    margin: 50px auto;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.word {
+    font-size: 2rem;
+    letter-spacing: 10px;
+    margin: 20px 0;
+}
+
+.attempts {
+    margin: 10px 0;
+}
+
+.message {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.letters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin: 20px 0;
+}
+
+.letter {
+    padding: 8px 12px;
+    border: 1px solid #333;
+    background: white;
+    cursor: pointer;
+}
+
+.letter:disabled {
+    background: #ddd;
+    cursor: not-allowed;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
