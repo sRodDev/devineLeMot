@@ -2,16 +2,32 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Devinette</title>
-    <script src="dico.js" defer></script>
-    <script src="script.js" defer></script>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Devinette</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/dico.js" defer></script>
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-<h1>Jeu de Devinette</h1>
-<p class="word" id="motAtrouver"></p>
-<p class="attempts" >Nombre de tentatives restantes : <span id="essaisRestant">5</span></p>
-<div class="letter-container" id="alphabet"></div>
-<button class="restart" id="reset">Recommencer</button>
+
+<main class="game">
+    <h1>Jeu de Devinette</h1>
+
+    <p id="motATrouver" class="word"></p>
+
+    <p class="attempts">
+        Tentatives restantes :
+        <span id="essaisRestants">5</span>
+    </p>
+
+    <p id="message" class="message"></p>
+
+    <div id="alphabet" class="letters"></div>
+
+    <button id="reset">Recommencer</button>
+</main>
+
 </body>
 </html>
