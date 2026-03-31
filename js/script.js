@@ -133,3 +133,28 @@ function reveler_une_lettre(lettre) {
         }
     }
 }
+
+/**
+ * Vérifier si le jeu est gagné
+ */
+function verif_victoire() {
+    return motCache.join("") === motATrouver;
+}
+
+/**
+ * Afficher le mot complet
+ */
+function reveler_mot() {
+    motDom.innerText = motATrouver;
+}
+
+/**
+ * Désactiver toutes les lettres
+ */
+function bloquer_lettres() {
+    const boutons = document.querySelectorAll(".letter");
+
+    boutons.forEach(bouton => {
+        bouton.disabled = true;
+    });
+}
