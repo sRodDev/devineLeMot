@@ -158,3 +158,16 @@ function bloquer_lettres() {
         bouton.disabled = true;
     });
 }
+
+/**
+ * Réactiver toutes les lettres
+ */
+function reactiver_lettres() {
+    const boutons = document.querySelectorAll(".letter");
+
+    boutons.forEach(bouton => {
+        bouton.disabled = false;
+    });
+}
+
+resetDom.addEventListener("click", reset);
